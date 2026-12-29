@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy New Year, Ma'am ✨💕🌷</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 25px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    text-align: center;
+    color: #a83e70;
+    background: linear-gradient(
+        135deg,
+        #ffe1ee,
+        #fff7fb,
+        #ffd5e8,
+        #f5e0ff
+    );
+    overflow-x: hidden;
+}
+
+.sparkle {
+    position: fixed;
+    font-size: 23px;
+    pointer-events: none;
+    animation: float 3s ease-in-out infinite;
+}
+
+.s1 { top: 7%; left: 8%; }
+.s2 { top: 13%; right: 9%; animation-delay: 1s; }
+.s3 { bottom: 12%; left: 10%; animation-delay: 1.5s; }
+.s4 { bottom: 9%; right: 10%; animation-delay: 2s; }
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0) rotate(-7deg);
+    }
+    50% {
+        transform: translateY(-14px) rotate(7deg);
+    }
+}
+
+.card {
+    width: 100%;
+    max-width: 480px;
+    padding: 28px 22px;
+    background: rgba(255, 255, 255, 0.91);
+    border: 2px solid white;
+    border-radius: 30px;
+    box-shadow: 0 12px 40px #e9b0cf;
+    position: relative;
+}
+
+.ribbon {
+    display: inline-block;
+    padding: 9px 14px;
+    border-radius: 25px;
+    background: #ffe4ef;
+    color: #b44c7e;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.kitty {
+    display: block;
+    width: 180px;
+    height: 190px;
+    object-fit: contain;
+    margin: 15px auto;
+    animation: float 3s ease-in-out infinite;
+}
+
+h1 {
+    color: #e45b99;
+    font-size: clamp(28px, 7vw, 37px);
+    line-height: 1.35;
+    margin: 15px 0;
+    text-shadow: 0 3px 12px #ffd1e5;
+}
+
+h2 {
+    color: #bd5b91;
+    font-size: 21px;
+}
+
+p {
+    line-height: 1.8;
+}
+
+.intro {
+    font-size: 16px;
+}
+
+.divider {
+    color: #e88cb6;
+    letter-spacing: 7px;
+    margin: 18px 0;
+}
+
+.envelope {
+    display: block;
+    font-size: 65px;
+    margin: 18px auto 5px;
+    animation: float 2s ease-in-out infinite;
+    filter: drop-shadow(0 5px 8px #f2bdd7);
+}
+
+.click-text {
+    color: #d64d91;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin: 10px 0 16px;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.55; }
+}
+
+button {
+    border: none;
+    border-radius: 30px;
+    padding: 14px 24px;
+    color: white;
+    background: linear-gradient(100deg, #ff78b2, #d98bdf);
+    box-shadow: 0 5px 16px #efb4d2;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+#status {
+    font-size: 13px;
+    color: #b44c7e;
+}
+
+#note {
+    display: none;
+    margin-top: 22px;
+    padding: 18px;
+    border: 1px dashed #e68db8;
+    border-radius: 20px;
+    background: #fff0f7;
+    animation: appear 0.7s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+footer {
+    font-size: 12px;
+    margin-top: 25px;
+    color: #bd7096;
+    line-height: 2;
+}
+</style>
+</head>
+
+<body>
+
+<div class="sparkle s1">✨</div>
+<div class="sparkle s2">💕</div>
+<div class="sparkle s3">🌷</div>
+<div class="sparkle s4">✨</div>
+
+<main class="card">
+
+    <div class="ribbon">A LITTLE SURPRISE FOR YOU 🎀</div>
+
+    <img
+        class="kitty"
+        src="hello-kitty.webp"
+        alt="Hello Kitty holding pink tulips"
+    >
+
+    <h1>
+        HAPPY NEW YEAR<br>
+        MA'AM ✨💕🌷
+    </h1>
+
+    <h2>Here Is Something 4U 💌</h2>
+
+    <p class="intro">
+        A little surprise, made with care,
+        just to make your new year a little sweeter. 🌸
+    </p>
+
+    <div class="divider">♡ ✧ ♡ ✧ ♡</div>
+
+    <div class="envelope">💌</div>
+
+    <p class="click-text">↓ CLICK HERE ↓</p>
+
+    <button id="surpriseButton" onclick="openSurprise()">
+        CLICK HERE 💌
+    </button>
+
+    <p id="status"></p>
+
+    <audio id="mySong" src="song.mp3" preload="auto"></audio>
+
+    <div id="note">
+        <h2>A Little Note For You 💗</h2>
+
+        <p>
+            Happy New Year, Ma'am! ✨💕🌷
+        </p>
+
+        <p>
+            I'm really glad that you're a part of my life.
+            Thank you for all our pyaarii conversations, the laughs,
+            and jb hamne puri raat baat ki thi subha tak vo mera fav moment hai 
+            and i guess apka bhi 💗
+        </p>
+
+        <p>
+            I hope 2027 me hamara bond aur bhi jyada pyaraa aur strong ho,and iss year ham dono milenge bhi to mere liye
+            ye vaise bhi bht speacial and i thank universe ki mujhe aapse milvaya
+           aapko universe countless reasons de smile ke and mai chahungauss smile vjha mai bnu. 🌷✨
+        </p>
+
+        <p>
+            please stay with me forver and
+            Wishing you a beautiful year ahead! 💕
+        </p>
+   
+        <div class="divider">♡ 🌸 ♡ 🌷 ♡</div>
+    </div>
+
+    <footer>
+        Made with ♡ and lots of care<br>
+        ✨💕🌷 • NEW YEAR 2027 • ✨💕🌷
+    </footer>
+
+</main>
+
+<script>
+async function openSurprise() {
+    const note = document.getElementById("note");
+    const song = document.getElementById("mySong");
+    const button = document.getElementById("surpriseButton");
+    const status = document.getElementById("status");
+
+    note.style.display = "block";
+    note.scrollIntoView({
+        behavior: "smooth",
+        block: "nearest"
+    });
+
+    if (song.paused) {
+        try {
+            await song.play();
+            button.textContent = "Pause Music 🎵";
+            status.textContent = "A little music, just for you 💕";
+        } catch (error) {
+            status.textContent =
+                "Your surprise is open! Add song.mp3 to play music 🎵";
+        }
+    } else {
+        song.pause();
+        button.textContent = "Play Music 🎵";
+        status.textContent = "Music paused 💗";
+    }
+}
+</script>
+
+</body>
+</html>
